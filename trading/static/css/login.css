@@ -1,0 +1,148 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000; /* Black background */
+  font-family: 'Open Sans', sans-serif;
+  color: #baff00; /* Neon green */
+}
+
+/* Main container */
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+/* Left side */
+.login-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bull-img {
+  max-width: 500px;
+  margin-bottom: 20px;
+}
+
+
+
+/* Right side */
+.login-right {
+  flex: 0.8;
+  padding: 20px;
+  color: #baff00;
+}
+
+.login-title {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-label {
+  margin: 10px 0 15px;
+  font-size: 22px;
+}
+
+.form-input {
+  padding: 12px;
+  border-radius: 15px;
+  border: none;
+  margin-bottom: 25px;
+  font-size: 14px;
+  width: 100%;
+}
+
+.forgot-password {
+  text-align: right;
+  margin-bottom: 25px;
+}
+
+.forgot-password a {
+  color: #baff00;
+  font-size: 22px;
+  text-decoration: none;
+}
+
+.forgot-password a:hover {
+  text-decoration: underline;
+}
+
+.login-btn {
+  background-color: #33323c;
+  color: white;
+  padding: 16px;
+  border: none;
+  border-radius: 15px;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-btn:hover {
+  background-color: #444;
+}
+
+.register-link {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 22px;
+}
+
+.register-link a {
+  color: #baff00;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+/* ===================== Responsive ===================== */
+
+/* Small screens: 300px – 600px */
+@media (max-width: 600px) {
+  .login-container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .bull-img, .gold-img {
+    max-width: 200px;
+  }
+
+  .login-title {
+    font-size: 24px;
+  }
+}
+
+/* Medium screens: 601px – 768px */
+@media (min-width: 601px) and (max-width: 768px) {
+  .login-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .bull-img, .gold-img {
+    max-width: 250px;
+  }
+
+  .login-title {
+    font-size: 28px;
+  }
+}

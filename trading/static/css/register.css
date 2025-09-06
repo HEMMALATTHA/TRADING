@@ -1,0 +1,140 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000;
+  font-family: 'Open Sans', sans-serif;
+  color: #baff00;
+}
+
+/* Main Container */
+.register-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Left Image Section */
+.register-left {
+  flex: 1.5;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.bull-img {
+  max-width: 90%;
+  height: auto;
+}
+
+
+/* Right Form Section */
+.register-right {
+  flex: 1.2;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.register-title {
+  text-align: center;
+  color: #baff00;
+  font-size: 30px;
+  margin-bottom: 60px;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-label {
+  margin-top: 15px;
+  font-size: 24px;
+  color: #baff00;
+}
+
+.form-input {
+  width: 100%;
+  padding: 20px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 15px;
+  font-size: 20px;
+}
+
+.register-btn {
+  margin-top: 35px;
+  padding: 16px;
+  border: none;
+  border-radius: 15px;
+  background-color: #44424d;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-btn:hover {
+  background-color: #baff00;
+  color: #000;
+}
+
+.login-link {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 22px;
+  color: #baff00;
+}
+
+.login-link a {
+  color: #baff00;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive ===================== */
+
+/* Small screens (max 600px) */
+@media (max-width: 600px) {
+  .register-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .register-left {
+    display: none; /* hide images on small screens */
+  }
+
+  .register-right {
+    width: 100%;
+    padding: 20px;
+  }
+}
+
+/* Medium screens (601px–768px) */
+@media (min-width: 601px) and (max-width: 768px) {
+  .register-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+  }
+
+  .register-left {
+    display: none; /* hide images on medium screens too */
+  }
+
+  .register-right {
+    width: 90%;
+  }
+}

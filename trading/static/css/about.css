@@ -1,0 +1,385 @@
+/* Container */
+.about-container {
+  position: relative;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  border-radius: 45px;
+  overflow: hidden;
+}
+
+
+
+/* Image */
+.about-image {
+  width: 100%;
+  height: 350px;         /* fixed height for desktop */
+  display: block;
+  object-fit: cover;     /* crop image neatly */
+  border-radius: 45px;
+}
+
+/* Overlay */
+.about-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.about-title {
+  color: black;
+  font-size: 65px;
+  font-weight: 900;
+  
+  
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.6);
+}
+
+.about-highlight {
+  color: #baff00; /* gold highlight */
+}
+
+/* Mobile screens */
+@media (min-width: 300px) and (max-width: 600px) {
+  .about-image {
+    height: 180px;
+  }
+  .about-title {
+    font-size: 20px;
+  }
+}
+
+/* Tablets */
+@media (min-width: 601px) and (max-width: 768px) {
+  .about-image {
+    height: 220px;
+  }
+  .about-title {
+    font-size: 26px;
+  }
+}
+/* Who Section Container */
+.who-container {
+  text-align: center;
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 20px;
+  color: white;
+}
+
+/* Title */
+.who-title {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #e0e0e0;
+}
+
+/* Highlight */
+.who-highlight {
+  color: #baff00; /* neon green */
+  font-weight: 800;
+}
+
+/* Paragraph text */
+.who-text {
+  font-size: 24px;
+  line-height: 1.5;
+  margin-bottom: 15px;
+  color: #f5f5f5;
+}
+
+/* Mobile (300–600px) */
+@media (min-width: 300px) and (max-width: 600px) {
+  .who-title {
+    font-size: 20px;
+  }
+  .who-text {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+}
+
+/* Tablet (601–768px) */
+@media (min-width: 601px) and (max-width: 768px) {
+  .who-title {
+    font-size: 24px;
+  }
+  .who-text {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+}
+/* Mission Section Container */
+.mission-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 1300px;
+  margin: auto;
+  gap: 20px;
+  flex-wrap: wrap; /* allow stacking on small screens */
+}
+
+/* Left: Image */
+.mission-image {
+  position: relative;
+  z-index: 1;
+}
+/* Left: Image */
+.mission-image img {
+  width: 650px;
+  height: 350px;
+ 
+  display: block;
+}
+
+/* Right: Text Box */
+.mission-textbox {
+background: #f9f9f9;
+  padding: 30px;
+ 
+  max-width: 550px;
+  height:300px;
+  position: relative;
+  z-index: 2;
+  margin-left: -100px;  /* pull it left to overlap the image */
+  margin-top: 20px;     /* adjust vertical placement */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+
+.mission-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #111;
+  text-align: center;
+}
+
+.mission-description {
+  font-size: 25px;
+  line-height: 1.5;
+  color: #111;
+  text-align: center;
+}
+
+/* Mobile (300–600px) */
+@media (min-width: 300px) and (max-width: 600px) {
+  .mission-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .mission-image img {
+    width: 100%;
+    height: auto;
+  }
+  .mission-textbox {
+  margin: 10px 0 0 0;  /* reset overlap for mobile */
+    max-width: 100%;
+  }
+  
+  .mission-title {
+    font-size: 18px;
+  }
+  .mission-description {
+    font-size: 14px;
+  }
+}
+
+/* Tablet (601–768px) */
+@media (min-width: 601px) and (max-width: 768px) {
+  .mission-image img {
+    width: 350px;
+  }
+  .mission-textbox {
+    max-width: 350px;
+    padding: 25px;
+    margin-left: -80px; 
+  }
+  .mission-title {
+    font-size: 20px;
+  }
+  .mission-description {
+    font-size: 16px;
+  }
+}
+/* Vision Section */
+.vision-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  
+
+  position: relative;
+  margin: 70px auto auto auto;
+  max-width: 1300px;
+}
+
+/* Vision Text */
+.vision-text {
+  background: #f8f8f8;
+  padding: 30px;
+  max-width: 550px;
+  height:300px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  z-index: 2;
+}
+
+.vision-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  text-align: center;
+  color: #111;
+}
+
+.vision-description {
+  font-size: 25px;
+  line-height: 1.5;
+  text-align: center;
+  color: #222;
+}
+
+/* Vision Image */
+.vision-image {
+  position: relative;
+  top: 10px; /* overlap effect */
+  z-index: 1;
+  right: 45px;
+}
+
+.vision-image img {
+  width: 100%;
+  max-width: 650px;
+  height:350px;
+  margin-right: 100px;
+  display: block;
+}
+
+/* ---------- Responsive ---------- */
+
+/* Mobile (300–600px) */
+@media (max-width: 600px) {
+  .vision-section {
+    flex-direction: column;
+    text-align: center;
+  }
+  .vision-image {
+    top: 0; /* remove overlap on small screens */
+  }
+  .vision-text {
+    padding: 20px;
+  }
+  .vision-title {
+    font-size: 20px;
+  }
+  .vision-description {
+    font-size: 14px;
+  }
+}
+
+/* Tablet (601–768px) */
+@media (min-width: 601px) and (max-width: 768px) {
+  .vision-section {
+    flex-direction: column;
+    text-align: center;
+  }
+  .vision-image {
+    top: -15px;
+  }
+  .vision-text {
+    padding: 25px;
+    max-width: 400px;
+  }
+  .vision-title {
+    font-size: 22px;
+  }
+  .vision-description {
+    font-size: 16px;
+  }
+}
+/* Container */
+.choose-container {
+  max-width: 1300px;
+  margin: auto;
+  text-align: center;
+  padding: 0 20px;
+}
+
+/* Title */
+.choose-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 40px;
+  margin-top: 80px;
+  color: #fff;
+}
+
+.choose-highlight {
+  color: #baff00; /* neon green */
+}
+
+/* Grid layout */
+.choose-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* Each Box */
+.choose-box {
+  background: linear-gradient(to bottom, #f0f0f0, #e6e6e6);
+  padding: 30px 20px;
+  border-radius: 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.choose-box:hover {
+  transform: translateY(-5px);
+}
+
+/* Icons */
+.choose-icon {
+  font-size: 80px;
+  color: #111;
+  margin-bottom: 15px;
+}
+
+/* Text */
+.choose-text {
+  font-size: 24px;
+  font-weight: 500;
+  color: #111;
+  line-height: 1.4;
+}
+
+/* Mobile (300–600px) */
+@media (min-width: 300px) and (max-width: 600px) {
+  .choose-grid {
+    grid-template-columns: 1fr;
+  }
+  .choose-title {
+    font-size: 20px;
+  }
+  .choose-text {
+    font-size: 14px;
+  }
+}
+
+/* Tablet (601–768px) */
+@media (min-width: 601px) and (max-width: 768px) {
+  .choose-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .choose-title {
+    font-size: 22px;
+  }
+  .choose-text {
+    font-size: 15px;
+  }
+}

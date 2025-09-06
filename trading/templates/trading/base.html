@@ -1,0 +1,112 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Fonts -->
+   <link rel="icon" type="image/x-icon" href="{% static 'images/favicon.jpg' %}">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+{% block head %}{% endblock head %}
+
+  <title>{% block title %}Traco Trading{% endblock %}</title>
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="nav-container">
+    <div class="logo">
+      <div class="bars">
+        <span class="bar short"></span>
+        <span class="bar long"></span>
+      </div>
+      <div class="text">TRACO</div>
+    </div>
+
+    <nav class="nav-links">
+      <a href="{% url 'home' %}">Home</a>
+      <a href="{% url 'about' %}">About Us</a>
+      <a href="{% url 'stocks' %}">Blogs</a>
+      <a href="{% url 'partner' %}">Become a Partner</a>
+    </nav>
+
+    <div class="nav-profile">
+      <a href="{% url 'register' %}"><span class="profile-icon">👤</span></a>
+    </div>
+  </header>
+
+  <main class="content-container">
+    {% block content %}
+    <!-- Content from other templates goes here -->
+    {% endblock %}
+  </main>
+  <footer class="traco-footer">
+  <div class="footer-container">
+
+    <!-- Logo + Social -->
+    <div class="footer-brand">
+      <div class="footer-logo">
+        <div class="footer-bars">
+          <span class="footer-bar short"></span>
+          <span class="footer-bar long"></span>
+        </div>
+        <div class="footer-text">TRACO</div>
+      </div>
+      <p class="footer-touch">Get in Touch</p>
+      <div class="footer-social">
+    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+<a href="#"><i class="fa-brands fa-twitter"></i></a>
+<a href="#"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <!-- Links -->
+    <div class="footer-links">
+      <h4>Home</h4>
+      <ul>
+        <li><a href="#">Trade Investor</a></li>
+        <li><a href="{% url 'about' %}">About Us</a></li>
+        <li><a href="{% url 'stocks' %}">Blogs</a></li>
+        <li><a href="{% url 'partner' %}">Become a Partner</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h4>Information</h4>
+      <ul>
+        <li><a href="#">Market Explore</a></li>
+        <li><a href="#">Ready Token</a></li>
+        <li><a href="#">Main Option</a></li>
+        <li><a href="#">File Checking</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-links">
+      <h4>Resources</h4>
+      <ul>
+        <li><a href="#">FAQ’s</a></li>
+        <li><a href="#">Blogs</a></li>
+        <li><a href="#">Doc</a></li>
+        <li><a href="#">Press Kit</a></li>
+      </ul>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-newsletter">
+      <h4>Newsletter</h4>
+      <form>
+        <input type="email" placeholder="Enter Your Email">
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="newsletter-text">
+        NFT’s are Transforming the way Commerce is a Transacted.
+      </p>
+    </div>
+  </div>
+</footer>
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</body>
+</html>

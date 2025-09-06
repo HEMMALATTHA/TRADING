@@ -1,0 +1,106 @@
+{% extends 'trading/base.html' %}
+{% load static %}
+{% block head %}
+   
+    <link rel="stylesheet" href="{% static 'css/personal.css' %}"> 
+    {# using the same CSS since layout is same #}
+
+{% endblock head %}
+{% block title %}
+    Personal Finance | Traco Trading
+{% endblock title %}
+
+{% block content %}
+    <main> 
+        <section class="stocks-section">
+    <div class="stocks-content">
+      <h2 class="stocks-title">Manage Money</h2>
+      <h3 class="stocks-subtitle">Secure Future</h3>
+      <p class="stocks-desc">
+        Whether you’re planning savings, budgeting, or investments, explore practical tips with 
+        <span class="stocks-highlight">TRACO</span> blogs
+      </p>
+    </div>
+
+    <div class="stocks-image-wrapper">
+      {% if section.main_image %}
+        <img src="{{ section.main_image.url }}" alt="Personal Finance Image" class="stocks-image">
+      {% endif %}
+
+      <div class="stocks-circle"></div>
+
+      {% if section.star1 %}
+        <img src="{{ section.star1.url }}" alt="Star 1" class="stocks-star stocks-star1">
+      {% endif %}
+      {% if section.star2 %}
+        <img src="{{ section.star2.url }}" alt="Star 2" class="stocks-star stocks-star2">
+      {% endif %}
+    </div>
+  </section>
+
+
+
+  <section id="stocks-navbar">
+  <div class="stocks-nav-container">
+    <ul class="stocks-nav-list">
+      <li class="stocks-nav-item {% if active_tab == 'stocks' %}active{% endif %}">
+        <a href="{% url 'stocks' %}">Stocks</a>
+      </li>
+      <li class="stocks-nav-item {% if active_tab == 'mutual' %}active{% endif %}">
+        <a href="{% url 'mutual' %}">Mutual Funds</a>
+      </li>
+      <li class="stocks-nav-item {% if active_tab == 'personal' %}active{% endif %}">
+        <a href="{% url 'personal' %}">Personal Finance</a>
+      </li>
+      <li class="stocks-nav-item {% if active_tab == 'futures' %}active{% endif %}">
+        <a href="{% url 'futures' %}">Futures & Options</a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+
+<div class="stocks-card-container">
+
+    {% for img in personal_images %}
+        <!-- Card {{ forloop.counter }} -->
+        <div class="stocks-card">
+            <div class="stocks-card-image">
+                <img src="{{ img.image.url }}" alt="Personal Finance {{ forloop.counter }}">
+                
+                {% if forloop.counter == 1 %}
+                    <div class="stocks-card-title">How to make 1 Cr</div>
+                {% elif forloop.counter == 2 %}
+                    <div class="stocks-card-title">HRA Tax Guide</div>
+                {% elif forloop.counter == 3 %}
+                    <div class="stocks-card-title">Crorepati with $10k SIP</div>
+                {% endif %}
+            </div>
+            <div class="stocks-card-body">
+                {% if forloop.counter == 1 %}
+                    <p class="stocks-card-meta">4 Mins Read · 02 Jun 2025</p>
+                    <h3 class="stocks-card-subtitle">Learn how to budget monthly and cut unnecessary expenses</h3>
+                {% elif forloop.counter == 2 %}
+                    <p class="stocks-card-meta">5 Mins Read · 08 Jun 2025</p>
+                    <h3 class="stocks-card-subtitle">Why every household needs an emergency fund and how to build it</h3>
+                {% elif forloop.counter == 3 %}
+                    <p class="stocks-card-meta">6 Mins Read · 15 Jun 2025</p>
+                    <h3 class="stocks-card-subtitle">Step-by-step guide to secure retirement planning in India</h3>
+                {% endif %}
+            </div>
+        </div>
+    {% endfor %}
+
+</div>
+
+
+
+<div class="stocks-more-container">
+    <button class="stocks-more-btn">
+        More <span class="stocks-more-arrow">▼</span>
+    </button>
+</div>
+
+    </main>
+{% endblock content %}

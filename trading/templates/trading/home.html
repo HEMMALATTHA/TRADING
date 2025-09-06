@@ -1,0 +1,373 @@
+{% extends 'trading/base.html' %}
+{% load static %}
+{% block head %}
+   
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+
+{% endblock head %}
+{% block title %}
+    Home | Traco Trading
+{% endblock title %}
+
+{% block content %}
+    <main> 
+
+<section class="hero2-section">
+  <div class="hero2-container">
+
+    <!-- Left Text -->
+    <div class="hero2-text">
+      <p class="hero2-subtitle">Keep Your Money Safe <span class="hero2-dots">!!!!</span></p>
+
+      <h1 class="hero2-title">
+        Build Confidence With <br>
+        Every Single Trade. <br>
+        <span class="titlespan"> Invest for Your Future</span>
+      </h1>
+
+      <!-- underline -->
+      <div class="hero2-underline"></div>
+
+      <!-- users -->
+      <div class="hero2-users">
+        <div class="hero2-avatars">
+          <img src="{% static 'images/user1.jfif' %}" alt="user">
+          <img src="{% static 'images/user2.jpeg' %}" alt="user">
+          <img src="{% static 'images/user3.jpg' %}" alt="user">
+          <img src="{% static 'images/user4.png' %}" alt="user">
+          <img src="{% static 'images/user5.png' %}" alt="user">
+        </div>
+        <div class="hero2-user-text">
+          <strong>500+</strong><br>
+          Realtime Users
+        </div>
+      </div>
+
+      <!-- last line with arrow -->
+      <div class="hero2-cta">
+        <div class="hero2-arrow">
+          <span>➜</span>
+        </div>
+        <p>Your Trading Journey Started Here….</p>
+      </div>
+    </div>
+
+    <!-- Right Image -->
+    <div class="hero2-image">
+      <img src="{% static 'images/bigboy.png' %}" alt="Trader holding phone">
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+<section class="twenty-section">
+  <div class="twenty-container">
+    <div class="twenty-line"></div>
+    <div class="twenty-number">
+      <img src="{% static 'images/image_6__1_-removebg-preview.png' %}" alt="20 Years">
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+<section class="partners-section">
+  <div class="partners-container">
+
+    <!-- Left Content -->
+    <div class="partners-text">
+      <p class="partners-main">
+        20 years of industry expertise, we've empowered thousands
+        of traders to take control of their financial future. Our platform
+        <span class="highlight">
+          combines proven experience with cutting-edge tools to help you trade smarter, faster, and more confidently.
+        </span>
+      </p>
+
+      <!-- New wrapper -->
+      <div class="partners-bottom">
+        <p class="partners-sub">
+          <span class="highlight-green">Your Trusted</span><br>
+          <span class="highlight-green">Partners of TRACO</span>
+        </p>
+
+        <p class="partners-footer">
+          Built on trust. Driven by results.<br>
+          Your partner in every market move.
+        </p>
+      </div>
+    </div>
+
+    <!-- Right Image -->
+    <div class="partners-image">
+      <img src="{% static 'images/mobile.png' %}" alt="Trading App on Mobile">
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+<section class="unique-cards-section">
+  <div class="unique-cards-wrapper">
+    
+    <!-- Left Card -->
+    <div class="unique-card unique-card-1">
+      <h2>01.</h2>
+      <p>Service For Any <br> Level of Expertise.</p>
+    </div>
+
+    <!-- Center Card (overlay + taller) -->
+    <div class="unique-card unique-card-2">
+      <h2>02.</h2>
+      <h3>Industries Best Practices</h3>
+      <p>
+        We follow the industry's best practices to ensure security, transparency,
+        and performance at every level. From advanced risk management to ........
+      </p>
+      <a href="#" class="unique-learn-more">Learn More →</a>
+    </div>
+
+    <!-- Right Card -->
+    <div class="unique-card unique-card-3">
+      <h2>03.</h2>
+      <p>Protected By <br> Insurance</p>
+    </div>
+
+  </div>
+</section>
+
+<section class="howitworks-section">
+  <h2 class="howitworks-title">How it Works?</h2>
+  <div class="howitworks-wrapper">
+    <img src="{% static 'images/home10.PNG' %}" alt="How it works" class="howitworks-image">
+  </div>
+</section>
+
+
+
+
+<div class="dashboard">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <img src="{% static 'images/user5.png' %}" alt="Profile" class="profile-img">
+      <div>
+        <h2 class="sidebar-title">Hiima Trading</h2>
+        <p class="sidebar-subtitle">Group</p>
+      </div>
+    </div>
+
+    <div class="sidebar-user">
+      <img src="{% static 'images/user1.jfif' %}" alt="User" class="user-img">
+      <div>
+        <p class="user-name">Hello John</p>
+        <p class="user-email">Johnbenando.gmail.in</p>
+      </div>
+    </div>
+
+    <nav class="menu">
+      <a href="#">📊 Dashboard</a>
+      <a href="#">🏠 Live Trading Room</a>
+      <a href="#">🛠 Trading Tools</a>
+      <a href="#">🧮 FX Calculator</a>
+      <a href="#">📰 News Calendar</a>
+      <a href="#">⭐ Elite Trader Tools</a>
+      <a href="#">📈 Market Analysis</a>
+      <a href="#">📌 Trading Central Plug in</a>
+      <a href="#">📊 Auto Trendline Plug in</a>
+      <a href="#">🛡 Support/Residence Plt</a>
+      <a href="#">👥 Mentorship</a>
+      <a href="#">📅 Book a Misting</a>
+    </nav>
+  </aside>
+
+  <!-- Main -->
+  <main class="main">
+    <!-- Top Bar -->
+    <div class="topbar">
+      <div>
+        <p>Account 123456 <span class="status active"></span></p>
+        <small>Active</small>
+      </div>
+      <div class="evaluation">
+        <p>Evaluation $15,000</p>
+        <button class="reset-btn">RESET</button>
+      </div>
+    </div>
+
+    <!-- Stat Cards -->
+    <div class="stats">
+      <div class="stat-card">
+        <h3>Balance:</h3>
+        <p class="stat-value">$15,078.00</p>
+        <span class="stat-change green">▲ 55% this Week</span>
+      </div>
+      <div class="stat-card">
+        <h3>Equality:</h3>
+        <p class="stat-value">$13,485.44</p>
+        <span class="stat-change red">▼ 35% this Week</span>
+      </div>
+      <div class="stat-card">
+        <h3>Max Risk Capital:</h3>
+        <p class="stat-value">$178.00</p>
+        <small>Updated Every 10 seconds</small>
+      </div>
+      <div class="stat-card">
+        <h3>Drawdown Limit:</h3>
+        <p class="stat-value">$15,078.00</p>
+        <small>Highest Balance $15078.00</small>
+      </div>
+    </div>
+
+    <!-- Account Balance & Right Cards -->
+    <div class="content-row">
+      <!-- Account Balance Chart -->
+      <section class="account-section">
+        <div class="chart-card">
+          <h3 class="chart-title">Account Balance</h3>
+          <p class="chart-subtitle">Monitor Your Account Balance Fluctuation Over Time</p>
+
+          <div class="chart-wrapper">
+            <!-- Y Axis -->
+            <div class="y-axis">
+              <span>100</span>
+              <span>80</span>
+              <span>60</span>
+              <span>40</span>
+              <span>20</span>
+              <span>0</span>
+            </div>
+
+            <!-- Chart -->
+            <div class="chart">
+              <svg viewBox="0 0 500 250" preserveAspectRatio="none" class="line-chart">
+                <!-- Green Line -->
+                <polyline fill="none" stroke="#00ff55" stroke-width="3"
+                  points="0,200 100,180 200,120 300,210 400,140 500,170" />
+
+                <!-- Red Line -->
+                <polyline fill="none" stroke="#ff5555" stroke-width="3"
+                  points="0,190 100,190 200,160 300,80 400,160 500,210" />
+
+                <!-- Dots -->
+                <circle cx="200" cy="120" r="5" fill="#00ff55" />
+                <circle cx="300" cy="80" r="5" fill="#ff5555" />
+              </svg>
+
+              <!-- X Axis -->
+              <div class="x-axis">
+                <span>Jun</span>
+                <span>Jul</span>
+                <span>Aug</span>
+                <span>Sep</span>
+                <span>Oct</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Side Cards -->
+      <aside class="right-cards">
+        <div class="right-card">
+          <h3>Drawdown</h3>
+          <div class="circle-progress" data-percent="25">
+            <svg viewBox="0 0 36 36" class="circular-chart green">
+              <path class="circle-bg"
+                d="M18 2.0845
+                  a 15.9155 15.9155 0 0 1 0 31.831
+                  a 15.9155 15.9155 0 0 1 0 -31.831"/>
+              <path class="circle"
+                stroke-dasharray="25, 100"
+                d="M18 2.0845
+                  a 15.9155 15.9155 0 0 1 0 31.831
+                  a 15.9155 15.9155 0 0 1 0 -31.831"/>
+              <text x="18" y="20.35" class="percentage">25%</text>
+            </svg>
+          </div>
+          <p><strong>25%</strong> Of Your Balance Left</p>
+          <p><strong>31%</strong> Of Your Equality Left</p>
+        </div>
+
+        <div class="right-card">
+          <h3>Goals</h3>
+          <div class="circle-progress" data-percent="11">
+            <svg viewBox="0 0 36 36" class="circular-chart blue">
+              <path class="circle-bg"
+                d="M18 2.0845
+                  a 15.9155 15.9155 0 0 1 0 31.831
+                  a 15.9155 15.9155 0 0 1 0 -31.831"/>
+              <path class="circle"
+                stroke-dasharray="11, 100"
+                d="M18 2.0845
+                  a 15.9155 15.9155 0 0 1 0 31.831
+                  a 15.9155 15.9155 0 0 1 0 -31.831"/>
+              <text x="18" y="20.35" class="percentage">11%</text>
+            </svg>
+          </div>
+          <p><strong>11%</strong> $1,087 Out Of $10,000</p>
+          <p><strong>31%</strong> 7 Trading Days out of 30 Days</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section class="community-section" id="community-section-id">
+    <div class="community-container">
+        <h2 class="community-heading">
+            Build a <span class="community-highlight">Strong</span> Community
+        </h2>
+        <p class="community-text">
+            Join a global network of passionate traders. Share strategies, 
+            learn from experts, and grow together in a supportive, 
+            success-driven environment.
+        </p>
+    </div>
+</section>
+
+<section class="home-gallery-section" id="gallery-section">
+        <div class="gallery-grid" id="gallery-grid">
+            {% for img in gallery_images %}
+                <div class="gallery-item" id="gallery-item-{{ forloop.counter }}">
+                    <img src="{{ img.image.url }}" alt="{{ img.title|default:'Gallery Image' }}">
+                </div>
+            {% endfor %}
+        </div>
+    </section>
+    </main>
+{% endblock content %}

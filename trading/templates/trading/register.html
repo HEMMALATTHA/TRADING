@@ -1,0 +1,99 @@
+{% extends 'trading/base.html' %}
+{% load static %}
+{% block head %}
+   
+    <link rel="stylesheet" href="{% static 'css/register.css' %}">
+
+{% endblock head %}
+{% block title %}
+    Register | Traco Trading
+{% endblock title %}
+
+{% block content %}
+    <main> 
+        <div class="register-container">
+  <!-- Left Image Section -->
+  <div class="register-left">
+    <img src="{% static 'images/gold-bull.png' %}" alt="Bull Image" class="bull-img">
+    
+  </div>
+
+  <!-- Right Form Section -->
+  <div class="register-right">
+    <h2 class="register-title">Register</h2>
+    <form id="registerForm" class="register-form" method="post">
+      {% csrf_token %}
+  <!-- {{ form.as_p }} -->
+      <label for="name" class="form-label">Name</label>
+      <input type="text" id="name" name="name" class="form-input" required>
+
+      <label for="mobile" class="form-label">Mobile No</label>
+      <input type="text" id="mobile" name="mobile" class="form-input" required>
+
+      <label for="email" class="form-label">E-mail Id</label>
+      <input type="email" id="email" name="email" class="form-input" required>
+
+      <label for="password" class="form-label">Password</label>
+      <input type="password" id="password" name="password" class="form-input" required>
+
+      <label for="confirmPassword" class="form-label">Confirm Password</label>
+      <input type="password" id="confirmPassword" name="confirmPassword" class="form-input" required>
+
+      <button type="submit" class="register-btn">Register</button>
+    </form>
+
+    <p class="login-link">
+      Already Have an Account? 
+      <a href="{% url 'login' %}">Log in Here</a>
+    </p>
+  </div>
+</div>
+
+<!-- Validation Script -->
+<script>
+document.getElementById("registerForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  let name = document.getElementById("name").value.trim();
+  let mobile = document.getElementById("mobile").value.trim();
+  let email = document.getElementById("email").value.trim();
+  let password = document.getElementById("password").value.trim();
+  let confirmPassword = document.getElementById("confirmPassword").value.trim();
+
+  // Name validation
+  if(name.length < 3){
+    alert("Name must be at least 3 characters long");
+    return;
+  }
+
+  // Mobile validation (10 digits)
+  if(!/^[0-9]{10}$/.test(mobile)){
+    alert("Enter a valid 10-digit mobile number");
+    return;
+  }
+
+  // Email validation
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+    alert("Enter a valid email address");
+    return;
+  }
+
+  // Password validation
+  if(password.length < 6){
+    alert("Password must be at least 6 characters long");
+    return;
+  }
+
+  // Confirm Password
+  if(password !== confirmPassword){
+    alert("Passwords do not match");
+    return;
+  }
+
+  // If all validations pass → Submit form
+  this.submit();
+});
+</script>
+
+    </main>
+{% endblock content %}

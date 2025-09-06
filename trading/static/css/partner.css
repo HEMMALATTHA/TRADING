@@ -1,0 +1,215 @@
+.partner-main {
+  background: #000;
+  color: #fff;
+  padding: 10px;
+  margin-top: 70px;
+}
+
+.partner-container {
+  display: flex;
+  justify-content:start;
+  align-items: center;
+}
+
+.partner-left img {
+  max-width: 100%;
+  height: auto;
+  width:750px;
+}
+
+.partner-right {
+  max-width: 700px;
+}
+
+.partner-title {
+    margin-top: -50px;
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.partner-highlight {
+  color: #baff00;
+  font-weight: bold;
+}
+
+.partner-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.partner-row {
+  display: flex;
+  gap: 20px;
+}
+
+.partner-row input,
+.partner-row select {
+  flex: 1;
+  padding: 20px;
+  border-radius: 15px;
+  border: none;
+  font-size: 20px;
+}
+
+.partner-btn {
+  background: #baff00;
+  color: black;
+  padding: 20px;
+  border: none;
+  border-radius: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  width:50%;
+  font-size: 20px;
+}
+
+.partner-alt {
+  margin-top: 20px;
+  font-size: 22px;
+  color: #bbb;
+}
+
+/* ✅ Responsive Media Queries */
+@media (max-width: 768px) {
+  .partner-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .partner-row {
+    flex-direction: column;
+  }
+}
+/* Base layout */
+.personal-section {
+    padding: 20px 10px;
+    text-align: center;
+    color: white;
+}
+
+.personal-heading {
+    font-size: 32px;
+    font-weight: bold;
+    color: #baff00;  /* neon green */
+    margin-bottom: 15px;
+    margin-top: 20px;
+}
+
+.personal-subtext {
+    font-size: 30px;
+    color: #ffffff;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.personal-divider {
+    border: 0;
+    height: 1px;
+    background: #ccc;
+    margin: 20px auto;
+    width: 60%;
+}
+
+/* 📱 Small devices (300px–600px) */
+@media screen and (min-width: 300px) and (max-width: 600px) {
+    .personal-heading {
+        font-size: 18px;
+        line-height: 1.4;
+    }
+    .personal-subtext {
+        font-size: 14px;
+    }
+    .personal-divider {
+        width: 90%;
+    }
+}
+
+/* 📱 Tablets (601px–768px) */
+@media screen and (min-width: 601px) and (max-width: 768px) {
+    .personal-heading {
+        font-size: 20px;
+        line-height: 1.5;
+    }
+    .personal-subtext {
+        font-size: 16px;
+    }
+    .personal-divider {
+        width: 85%;
+    }
+}
+.features-section {
+    
+    padding: 40px 10px;
+    color: white;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin:  auto;
+}
+
+.feature-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.feature-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.feature-icon {
+    font-size: 44px;
+}
+
+/* Custom colors */
+.tech-icon { color: #00e5ff; }
+.training-icon { color: #c6ff00; }
+.research-icon { color: #76ff03; }
+.marketing-icon { color: #ff4081; }
+
+.feature-title {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0;
+    color:#d9f882
+}
+
+.feature-text {
+    
+    font-size: 24px;
+    line-height: 1.5;
+}
+
+/* 📱 Small devices (300px–600px) */
+@media screen and (min-width: 300px) and (max-width: 600px) {
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .feature-title {
+        font-size: 18px;
+    }
+    .feature-text {
+        font-size: 14px;
+    }
+}
+
+/* 📱 Tablets (601px–768px) */
+@media screen and (min-width: 601px) and (max-width: 768px) {
+    .features-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+    .feature-title {
+        font-size: 19px;
+    }
+    .feature-text {
+        font-size: 15px;
+    }
+}

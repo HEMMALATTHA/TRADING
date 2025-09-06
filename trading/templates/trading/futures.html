@@ -1,0 +1,107 @@
+{% extends 'trading/base.html' %}
+{% load static %}
+{% block head %}
+   
+    <link rel="stylesheet" href="{% static 'css/futures.css' %}">
+
+{% endblock head %}
+{% block title %}
+    Futures and Options | Traco Trading
+{% endblock title %}
+
+{% block content %}
+    <main> 
+        <section class="stocks-section">
+    <div class="stocks-content">
+      <h2 class="stocks-title">Don’t Just Gain info</h2>
+      <h3 class="stocks-subtitle">Build Knowledge</h3>
+      <p class="stocks-desc">
+        Whether you’re a new investor or a market expert, we’ve got something for everyone at the 
+        <span class="stocks-highlight">TRACO</span> blog
+      </p>
+    </div>
+
+    <div class="stocks-image-wrapper">
+      {% if section.main_image %}
+        <img src="{{ section.main_image.url }}" alt="Stocks Image" class="stocks-image">
+      {% endif %}
+
+      <div class="stocks-circle"></div>
+
+      {% if section.star1 %}
+        <img src="{{ section.star1.url }}" alt="Star 1" class="stocks-star stocks-star1">
+      {% endif %}
+      {% if section.star2 %}
+        <img src="{{ section.star2.url }}" alt="Star 2" class="stocks-star stocks-star2">
+      {% endif %}
+    </div>
+  </section>
+
+
+
+  <section id="stocks-navbar">
+  <div class="stocks-nav-container">
+    <ul class="stocks-nav-list">
+      <li class="stocks-nav-item {% if active_tab == 'stocks' %}active{% endif %}">
+        <a href="{% url 'stocks' %}">Stocks</a>
+      </li>
+      <li class="stocks-nav-item {% if active_tab == 'mutualfunds' %}active{% endif %}">
+        <a href="{% url 'mutual' %}">Mutual Funds</a>
+      </li>
+      <li class="stocks-nav-item {% if active_tab == 'personalfinance' %}active{% endif %}">
+        <a href="{% url 'personal' %}">Personal Finance</a>
+      </li>
+      <li class="stocks-nav-item {% if active_tab == 'futures' %}active{% endif %}">
+        <a href="{% url 'futures' %}">Futures & Options</a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+
+
+
+
+<div class="stocks-card-container">
+
+    {% for img in stock_images %}
+        <!-- Card {{ forloop.counter }} -->
+        <div class="stocks-card">
+            <div class="stocks-card-image">
+                <img src="{{ img.image.url }}" alt="Stock {{ forloop.counter }}">
+                
+                {% if forloop.counter == 1 %}
+                    <div class="stocks-card-title">Top Performing EV Stocks</div>
+                {% elif forloop.counter == 2 %}
+                    <div class="stocks-card-title">Top Rare Earth Stock</div>
+                {% elif forloop.counter == 3 %}
+                    <div class="stocks-card-title">Blue Chip Stock in May 2025</div>
+                {% endif %}
+            </div>
+            <div class="stocks-card-body">
+                {% if forloop.counter == 1 %}
+                    <p class="stocks-card-meta">5 Mins Read · 20 May 2025</p>
+                    <h3 class="stocks-card-subtitle">Top 5 Performing Stock in EV Sector in India</h3>
+                {% elif forloop.counter == 2 %}
+                    <p class="stocks-card-meta">4 Mins Read · 05 May 2025</p>
+                    <h3 class="stocks-card-subtitle">Top Rare Earth Stock in India</h3>
+                {% elif forloop.counter == 3 %}
+                    <p class="stocks-card-meta">5 Mins Read · 20 May 2025</p>
+                    <h3 class="stocks-card-subtitle">Top 10 BLUE Chip Stock to Watch in July 2025</h3>
+                {% endif %}
+            </div>
+        </div>
+    {% endfor %}
+
+</div>
+
+
+
+<div class="stocks-more-container">
+    <button class="stocks-more-btn">
+        More <span class="stocks-more-arrow">▼</span>
+    </button>
+</div>
+
+    </main>
+{% endblock content %}

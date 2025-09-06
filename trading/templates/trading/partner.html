@@ -1,0 +1,120 @@
+{% extends 'trading/base.html' %}
+{% load static %}
+{% block head %}
+   
+    <link rel="stylesheet" href="{% static 'css/partner.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+{% endblock head %}
+{% block title %}
+    Become a Partner| Traco Trading
+{% endblock title %}
+
+{% block content %}
+    <main class="partner-main">
+    <div class="partner-container">
+        <!-- Left Image -->
+        <div class="partner-left">
+            {% if banner and banner.image %}
+                <img src="{{ banner.image.url }}" alt="Partner Banner" class="partner-img">
+            {% endif %}
+        </div>
+
+        <!-- Right Form -->
+        <div class="partner-right">
+            <h2 class="partner-title">
+                Welcome to the First Step <br> of Becoming a <span class="partner-highlight">TRACO</span> Partner
+            </h2>
+
+            <form method="POST" class="partner-form">
+                {% csrf_token %}
+                <div class="partner-row">
+                    <input type="text" name="name" placeholder="Your Name" required>
+                    <input type="text" name="phone" placeholder="Phone Number" required>
+                </div>
+                <div class="partner-row">
+                    <input type="email" name="email" placeholder="E-Mail Id" required>
+                </div>
+                <div class="partner-row">
+                    <select name="city" required>
+                        <option value="">Select a City</option>
+                        <option>Mumbai</option>
+                        <option>Delhi</option>
+                        <option>Bangalore</option>
+                    </select>
+                    <input type="text" name="pincode" placeholder="Pin Code" required>
+                </div>
+                <button type="submit" class="partner-btn">Send OTP</button>
+            </form>
+
+            <p class="partner-alt">
+                Contact us Alternatively , You can Contact Our Business Partner Team <br>
+                <strong>Phone Number:</strong> 022 982231 <br>
+                <strong>Email id:</strong> Businesspartner@traco.in
+            </p>
+        </div>
+    </div>
+
+
+    <section class="personal-section" id="personal-section">
+    <h2 class="personal-heading" id="personal-heading">
+        People become partners to earn passive income and grow with a trusted brand.
+    </h2>
+    <p class="personal-subtext" id="personal-subtext">
+        They get access to high commissions, marketing<br> support, and long-term business potential.
+    </p>
+    <hr class="personal-divider" id="personal-divider">
+</section>
+
+
+
+<section class="features-section" id="features-section">
+    <div class="features-grid" id="features-grid">
+
+        <div class="feature-box" id="feature-tech">
+            <div class="feature-header">
+                <i class="fa-solid fa-chart-line feature-icon tech-icon"></i>
+                <h3 class="feature-title tech-title">Technology</h3>
+            </div>
+            <p class="feature-text">
+                A customer-centric focus on technology with pioneering product launches like TradeTiger,
+                online browser-based trading, installable terminals, mobile, call n trade and in-person
+                trade through branch offices.
+            </p>
+        </div>
+
+        <div class="feature-box" id="feature-training">
+            <div class="feature-header">
+                <i class="fa-solid fa-chalkboard feature-icon training-icon"></i>
+                <h3 class="feature-title training-title">Training</h3>
+            </div>
+            <p class="feature-text">
+                Comprehensive training for the business partner and their employees at the nearest branch.
+            </p>
+        </div>
+
+        <div class="feature-box" id="feature-research">
+            <div class="feature-header">
+                <i class="fa-solid fa-magnifying-glass-chart feature-icon research-icon"></i>
+                <h3 class="feature-title research-title">Research</h3>
+            </div>
+            <p class="feature-text">
+                In an information-centric business like ours, knowledge makes all the difference.
+                We deliver quality and in-depth research.
+            </p>
+        </div>
+
+        <div class="feature-box" id="feature-marketing">
+            <div class="feature-header">
+                <i class="fa-solid fa-bullhorn feature-icon marketing-icon"></i>
+                <h3 class="feature-title marketing-title">Marketing Support</h3>
+            </div>
+            <p class="feature-text">
+                Facilitating business development by client level events, and activities for your outlet.
+            </p>
+        </div>
+
+    </div>
+</section>
+</main>
+{% endblock content %}
